@@ -62,3 +62,4 @@ Learn the IR browser search and the Stage Positions window before touching the E
 Audio Ease and Altiverb are trademarks of Audio Ease. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature names and behavior mentioned here reflect the Windows release at the time of writing and may vary across versions.
 
 <!-- m:66ba240409 -->
+
